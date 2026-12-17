@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 21st Birthday Sweetheart ✨</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: sans-serif; background: linear-gradient(135deg, #1a0b2e, #3b1338, #180924); color: #fff5f8; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; }
+  .card { width: 100%; max-width: 480px; background: rgba(255, 255, 255, 0.09); border: 1.5px solid rgba(255, 182, 203, 0.4); border-radius: 28px; padding: 32px 26px; text-align: center; box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55); }
+  .page { display: none; }
+  .page:target { display: block; animation: popCard 0.4s ease; }
+  #p0 { display: block; }
+  .page:target ~ #p0 { display: none; }
+  @keyframes popCard { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+  .cover-title { font-family: Georgia, serif; font-size: 2.1rem; color: #ffb3c6; margin-bottom: 18px; line-height: 1.3; }
+  .cover-para { font-size: 0.98rem; color: #f2dce4; line-height: 1.75; margin-bottom: 16px; text-align: center; }
+  .tag { font-size: 0.8rem; color: #ffb3c6; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px; font-weight: bold; }
+  .flirty-note { background: rgba(255, 77, 141, 0.16); border: 1px solid rgba(255, 179, 198, 0.4); border-radius: 16px; padding: 12px 14px; margin-bottom: 14px; font-family: Georgia, serif; font-style: italic; font-size: 0.96rem; line-height: 1.55; color: #ffd6e0; }
+  .prompt { font-size: 0.95rem; color: #e8c7d3; margin-bottom: 10px; }
+  input[type="checkbox"], input[type="radio"] { display: none; }
+  .tap-obj { font-size: 4.4rem; cursor: pointer; display: inline-block; margin: 6px 0; transition: transform 0.25s ease; }
+  .tap-obj:hover { transform: scale(1.15); }
+  .poem { display: none; background: rgba(255, 240, 245, 0.13); border: 1.5px dashed #ffb3c6; border-radius: 20px; padding: 20px 16px; margin: 14px 0; font-family: Georgia, serif; font-size: 1.12rem; line-height: 1.75; color: #fff0f5; box-shadow: 0 12px 30px rgba(0,0,0,0.3); }
+  .reveal-check:checked ~ .poem, .right-opt:checked ~ .poem, .wrong2:checked ~ .poem { display: block; animation: popCard 0.45s cubic-bezier(0.22, 1, 0.36, 1); }
+  .reveal-check:checked ~ .next-btn, .right-opt:checked ~ .next-btn, .wrong2:checked ~ .next-btn { display: inline-block; }
+  .opt-label { display: block; width: 100%; padding: 12px; margin: 8px 0; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,194,209,0.4); border-radius: 14px; cursor: pointer; font-size: 0.92rem; }
+  .opt-label:hover { background: rgba(255, 117, 143, 0.28); }
+  .wrong-msg { display: none; color: #ffccd5; font-style: italic; font-size: 0.9rem; margin: 10px 0; }
+  .wrong1:checked ~ .wrong-msg.m1, .wrong2:checked ~ .wrong-msg.m2 { display: block; }
+  .btn, .next-btn { display: inline-block; background: linear-gradient(135deg, #ff4d8d, #d6336c); color: white; text-decoration: none; padding: 13px 28px; border-radius: 50px; font-weight: bold; font-size: 0.96rem; margin-top: 12px; box-shadow: 0 8px 20px rgba(255, 77, 141, 0.35); }
+  .next-btn { display: none; }
+</style>
+</head>
+<body onclick="startSong()">
+
+<div class="card">
+
+  <div class="page" id="p1">
+    <div class="tag">Poem 1 of 21</div>
+    <div class="flirty-note">"Look who's reading—the one who is always stuck in my mind 24/7 🙈✨"</div>
+    <div class="prompt">Tap the cloud to pop open your first poem...</div>
+    <input type="checkbox" id="c1" class="reveal-check">
+    <label for="c1" class="tap-obj">☁️</label>
+    <div class="poem">Kuch ajeeb sa ehsaas hai tera,<br>Na jaane kyun isse door jaane ka mann hi nahi karta.<br>Hota toh hai yeh sirf ek pal ke liye,<br>Par khushi de jaata hai jaane kitne palon ki.<br>Jab baadalon se zikr kiya is kashish ka,<br>Toh woh bhi sharma ke laal ho gaye.</div>
+    <br><a href="#p2" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p2">
+    <div class="tag">Poem 2 of 21</div>
+    <div class="flirty-note">"Careful, if you smile any brighter right now my screen might melt 💖🌅"</div>
+    <div class="prompt">Tap the setting sun...</div>
+    <input type="checkbox" id="c2" class="reveal-check">
+    <label for="c2" class="tap-obj">🌅</label>
+    <div class="poem">Aaj shaam dhalti hui dhoop ko dekha,<br>Toh achanak tera khayal aa gaya.<br>Jaise poora din thak kar aasmaan kisi ke kandhe par sir rakhta hai,<br>Bilkul waisa hi sukoon milta hai teri ek muskurahat se.<br>Agar duniya ki saari khubsurati ko ek naam dena ho,<br>Toh shayad woh naam sirf tera hi hoga.</div>
+    <br><a href="#p3" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p3">
+    <div class="tag">Poem 3 of 21</div>
+    <div class="flirty-note">"Funny how my favorite place in the entire world isn't on a map—it's wherever you are 🏡💕"</div>
+    <div class="prompt">Tap the door...</div>
+    <input type="checkbox" id="c3" class="reveal-check">
+    <label for="c3" class="tap-obj">🏡</label>
+    <div class="poem">Maine kabhi kitaabon mein ghar ka matlab nahi dhoonda,<br>Kyunki jab se tu mili hai, har jagah apni si lagti hai.<br>Tu woh pehli baarish hai jiska intezaar mitti sadiyon se karti hai,<br>Aur woh thandi hawa, jo bina kuch kahe saari thakaan le jaati hai.<br>Sach kahoon, toh mere har chote-bade khwab ka aakhiri rasta,<br>Bas tujh par hi aakar rukta hai.</div>
+    <br><a href="#p4" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p4">
+    <div class="tag">Poem 4 of 21</div>
+    <div class="flirty-note">"I know you're already blushing a little bit reading this... don't hide it 🌸💫"</div>
+    <div class="prompt">Tap the shy star...</div>
+    <input type="checkbox" id="c4" class="reveal-check">
+    <label for="c4" class="tap-obj">🌟</label>
+    <div class="poem">Pata nahi tere chehre par kya jaadu hai,<br>Ki jab bhi tu screen par aati hai, meri saari baatein kho jaati hain.<br>Kal raat taaron se teri tareef kya kar di,<br>Subah tak woh bhi bechare chamakna bhool gaye.<br>Ab tu isse padh kar jo dheere se muskura rahi hai na,<br>Bas wahi meri poori duniya hai.</div>
+    <br><a href="#p5" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p5">
+    <div class="tag">Poem 5 of 21</div>
+    <div class="flirty-note">"You have no idea how effortlessly you make my whole day better ✨☀️"</div>
+    <div class="prompt">Tap the morning light...</div>
+    <input type="checkbox" id="c5" class="reveal-check">
+    <label for="c5" class="tap-obj">🌤️</label>
+    <div class="poem">Kuch log zindagi mein shor bankar aate hain,<br>Aur kuch, subah ki pehli kiran ki tarah—bilkul chupchap, par sab kuch roshan kar jaate hain.<br>Tu meri zindagi ki wahi khamosh si roshni hai,<br>Jiske bina ab kisi bhi pal ka koi rang samajh nahi aata.</div>
+    <br><a href="#p6" class="next-btn">Next Poem →</a>
+  </div>
+  <div class="page" id="p6">
+    <div class="tag">Poem 6 of 21</div>
+    <div class="flirty-note">"Honestly, hearing your voice is my favorite part of every single day 📞💗"</div>
+    <div class="prompt">Tap to answer...</div>
+    <input type="checkbox" id="c6" class="reveal-check">
+    <label for="c6" class="tap-obj">📞</label>
+    <div class="poem">Jab bhi tera phone aata hai, toh lagta hai kisi ne khidki khol di ho,<br>Aur saari thakaan ek hi pal mein hawa ho jaati hai.<br>Teri aawaaz mein kuch toh aisi mithaas hai,<br>Ki meri khamoshi bhi sun kar muskurane lagti hai.</div>
+    <br><a href="#p7" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p7">
+    <div class="tag">Poem 7 of 21</div>
+    <div class="flirty-note">"Warning: Looking in the mirror today might make even your reflection shy 🪞😊"</div>
+    <div class="prompt">Tap the mirror...</div>
+    <input type="checkbox" id="c7" class="reveal-check">
+    <label for="c7" class="tap-obj">🪞</label>
+    <div class="poem">Aaj aaine se thoda bach kar rehna tum,<br>Kahin woh bhi tumhari saadgi par fida na ho jaaye.<br>Waise toh taareef karna meri aadat nahi,<br>Par tumhe dekh kar lafz khud-ba-khud sharma jaate hain.</div>
+    <br><a href="#p8" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p8">
+    <div class="tag">Poem 8 of 21</div>
+    <div class="flirty-note">"No matter how busy my day gets, my thoughts always find their way back to you 🌧️💭"</div>
+    <div class="prompt">Tap the raincloud...</div>
+    <input type="checkbox" id="c8" class="reveal-check">
+    <label for="c8" class="tap-obj">🌧️</label>
+    <div class="poem">Yeh meelon ki doori bas phone ki screen tak hi hai,<br>Warna mera har khayal toh roz tere paas hi baitha hota hai.<br>Jaise baarish ki boondein bina pooche mitti se mil jaati hain,<br>Bilkul waise hi tera ehsaas har pal mere saath rehta hai.</div>
+    <br><a href="#p9" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p9">
+    <div class="tag">Poem 9 of 21</div>
+    <div class="flirty-note">"If happiness had a soundtrack, it would just be you talking for hours 🎶🥰"</div>
+    <div class="prompt">Tap the musical note...</div>
+    <input type="checkbox" id="c9" class="reveal-check">
+    <label for="c9" class="tap-obj">🎵</label>
+    <div class="poem">Agar mujhse koi pooche ki meri sabse pasandida jagah kaunsi hai,<br>Toh main kisi shehar ka nahi, bas teri baaton ka naam loon.<br>Tu saath ho toh bilkul aam sa din bhi khaas ban jaata hai,<br>Jaise kisi simple si dhun ko uske sabse pyare lafz mil jaayein.</div>
+    <br><a href="#p10" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p10">
+    <div class="tag">Poem 10 of 21</div>
+    <div class="flirty-note">"One look at your eyes and I completely forget whatever I was about to say 🌊👀"</div>
+    <div class="prompt">Tap the seashell...</div>
+    <input type="checkbox" id="c10" class="reveal-check">
+    <label for="c10" class="tap-obj">🐚</label>
+    <div class="poem">Samundar ki gehraai toh logon ne bas suni hogi,<br>Maine toh usse teri aankhon mein utarte dekha hai.<br>Jab bhi tu nazrein jhuka kar hasti hai na,<br>Sach mein, waqt wahin rukne ka bahana dhoondta hai.</div>
+    <br><a href="#p11" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p11">
+    <div class="tag">Poem 11 of 21</div>
+    <div class="flirty-note">"Even nature is a little jealous of how effortlessly pretty you are today 🌹✨"</div>
+    <div class="prompt">Tap the rose...</div>
+    <input type="checkbox" id="c11" class="reveal-check">
+    <label for="c11" class="tap-obj">🌹</label>
+    <div class="poem">Aaj baarish ki boondein bhi thodi udaas nazar aa rahi hain,<br>Shayad unhe pata chal gaya hai ki tumhari saadgi unse zyada taaza hai.<br>Phoolon ne bhi aaj khilne se pehle tumhari ijaazat maangi hogi,<br>Kyunki poori kudrat bhi tumhari is muskurahat se jalne lagi hai.</div>
+    <br><a href="#p12" class="next-btn">Next Poem →</a>
+  </div>
+  <div class="page" id="p12">
+    <div class="tag">Poem 12 of 21</div>
+    <div class="flirty-note">"I don't need to wish on shooting stars anymore—my best wish already came true 🌠💖"</div>
+    <div class="prompt">Tap the shooting star...</div>
+    <input type="checkbox" id="c12" class="reveal-check">
+    <label for="c12" class="tap-obj">🌠</label>
+    <div class="poem">21 saal pehle aasmaan ne apna sabse khoobsurat sitara zameen par bheja tha,<br>Taaki meri zindagi mein kabhi andhera na ho.<br>Tumhara har ek din bilkul tumhari tarah hi pyara ho,<br>Kyunki tumse behtar tohfa mujhe kabhi mil hi nahi sakta.</div>
+    <br><a href="#p13" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p13">
+    <div class="tag">Poem 13 of 21</div>
+    <div class="flirty-note">"My morning doesn't officially start until I see a message from you ☕💌"</div>
+    <div class="prompt">Tap the warm cup of chai...</div>
+    <input type="checkbox" id="c13" class="reveal-check">
+    <label for="c13" class="tap-obj">☕</label>
+    <div class="poem">Subah ki pehli chai aur tera pehla message,<br>Bas yahi do cheezein hain jo mere din ko poora karti hain.<br>Tum door reh kar bhi itni paas lagti ho,<br>Jaise phoolon mein chhupi hui unki khushbu.</div>
+    <br><a href="#p14" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p14">
+    <div class="tag">Poem 14 of 21 — One Quick Guess!</div>
+    <div class="flirty-note">"Let's see how well you know the person  who is crazy about you 🌙😉"</div>
+    <div class="prompt">Which "-phile" do I become every night when I think of you?</div>
+    <input type="radio" name="q14" id="q14a" class="right-opt">
+    <input type="radio" name="q14" id="q14b" class="wrong1">
+    <input type="radio" name="q14" id="q14c" class="wrong2">
+    <label for="q14a" class="opt-label">Selenophile (Lover of the moon)</label>
+    <label for="q14b" class="opt-label">Dendrophile (Lover of trees)</label>
+    <label for="q14c" class="opt-label">Thalassophile (Lover of the sea)</label>
+    <div class="wrong-msg m1">🙈 Close! Hint: Look at the moon emoji above...</div>
+    <div class="wrong-msg m2">🌙 It is Selenophile (Moon lover) — read this slowly...</div>
+    <div class="poem">Log dhoondte honge khushiyan bade-bade khwabon mein,<br>Mera toh poora jahaan teri ek jhalak mein simat jaata hai.<br>Tu saath ho toh har raasta aasaan lagta hai,<br>Jaise andheri raat ko chaand ka sahara mil jaaye.</div>
+    <br><a href="#p15" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p15">
+    <div class="tag">Poem 15 of 21</div>
+    <div class="flirty-note">"I write poems all the time, yet the second you appear I forget every word 💌😳"</div>
+    <div class="prompt">Tap the love letter...</div>
+    <input type="checkbox" id="c15" class="reveal-check">
+    <label for="c15" class="tap-obj">💌</label>
+    <div class="poem">Maine aaj tak hazaaron lafz likhe honge,<br>Par jab bhi tum samne aati ho, meri saari shayari kahin kho jaati hai.<br>Tumhe dekh kar sirf ek hi khayal aata hai,<br>Ki kaash main tumhari muskurahat ko hamesha ke liye apni aankhon mein kaid kar sakoon.</div>
+    <br><a href="#p16" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p16">
+    <div class="tag">Poem 16 of 21</div>
+    <div class="flirty-note">"If my life were a book, you'd be the chapter I never want to finish reading 📖💞"</div>
+    <div class="prompt">Tap the open book...</div>
+    <input type="checkbox" id="c16" class="reveal-check">
+    <label for="c16" class="tap-obj">📖</label>
+    <div class="poem">Tum kisi pasandida kitaab ke uss panne jaisi ho,<br>Jahan main apna bookmark rakh kar hamesha ke liye ruk jaana chahta hoon.<br>Na aage badhne ka mann karta hai, na piche mud kar dekhne ka,<br>Bas tumhari baaton mein hi poori zindagi guzaarne ka dil karta hai.</div>
+    <br><a href="#p17" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p17">
+    <div class="tag">Poem 17 of 21</div>
+    <div class="flirty-note">"Stop biting your lip to hide that smile—I already know you're blushing 🍃🙈"</div>
+    <div class="prompt">Tap the spring breeze...</div>
+    <input type="checkbox" id="c17" class="reveal-check">
+    <label for="c17" class="tap-obj">🍃</label>
+    <div class="poem">Aaj mausam thoda badla-badla sa lag raha hai,<br>Lagta hai hawaon ne bhi teri aankhon ki tareef sun li hai.<br>Ab itna mat sharmaao isse padh kar,<br>Warna yeh phool bhi tumse jalne lagenge.</div>
+    <br><a href="#p18" class="next-btn">Next Poem →</a>
+  </div>
+  <div class="page" id="p18">
+    <div class="tag">Poem 18 of 21</div>
+    <div class="flirty-note">"I swear my phone gallery is 90% your photos and 10% me admiring them 📸💖"</div>
+    <div class="prompt">Tap the camera...</div>
+    <input type="checkbox" id="c18" class="reveal-check">
+    <label for="c18" class="tap-obj">📸</label>
+    <div class="poem">Mere phone ki gallery mein jitni bhi tasveerein hain tumhari,<br>Unhe dekh kar lagta hai jaise camera bhi tumhe dekh kar sharma gaya ho.<br>Har ek photo mein tum itni pyari kaise lag sakti ho,<br>Ki meri nazrein ek second ke liye bhi hatne se mana kar dein.</div>
+    <br><a href="#p19" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p19">
+    <div class="tag">Poem 19 of 21</div>
+    <div class="flirty-note">"You bring the kind of pure happiness that makes everything around you bloom 🦋🌸"</div>
+    <div class="prompt">Tap the butterfly...</div>
+    <input type="checkbox" id="c19" class="reveal-check">
+    <label for="c19" class="tap-obj">🦋</label>
+    <div class="poem">Tum kisi jungle ke un be-fikar phoolon jaisi ho,<br>Jinhe khilne ke liye kisi bageeche ki zaroorat nahi padti.<br>Jahan bhi jaati ho, apni masoomiyat se sab kuch mehka deti ho,<br>Aur main bas ek titli ki tarah tumhare aas-paas ghoomta rehta hoon.</div>
+    <br><a href="#p20" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p20">
+    <div class="tag">Poem 20 of 21</div>
+    <div class="flirty-note">"Forget physics—everything in my world naturally gravitates straight toward you 🧭💫"</div>
+    <div class="prompt">Tap the compass...</div>
+    <input type="checkbox" id="c20" class="reveal-check">
+    <label for="c20" class="tap-obj">🧭</label>
+    <div class="poem">Maine science mein padha tha ki har cheez zameen ki taraf kheenchti hai,<br>Par jab se tumhe dekha hai, saare niyam badal gaye hain.<br>Ab meri har soch, har muskurahat, aur har din ka rukh,<br>Sirf tumhari hi taraf mud jaata hai.</div>
+    <br><a href="#p21" class="next-btn">Next Poem →</a>
+  </div>
+
+  <div class="page" id="p21">
+    <div class="tag">Poem 21 of 21 — Birthday Finale!</div>
+    <div class="flirty-note">"21 looks so good on you—and I feel like the luckiest person just getting to celebrate you 🎂👑"</div>
+    <div class="prompt">Make a wish and tap your 21st Birthday Cake!</div>
+    <input type="checkbox" id="c21" class="reveal-check">
+    <label for="c21" class="tap-obj">🎂</label>
+    <div class="poem">Tum baarish ke baad aane wali us pehli dhoop jaise ho,
+Jo bina maange hi poore aasmaan ko roshan kar deti hai<br>
+Sach kahoon toh ab kisi aur cheez ki aadat hi nahi rahi,<br>
+Bas tumhari ek jhalak hi mera poora din bana deti hai. <br> Aaj tum 21 ki ho gayi ho, aur lagta hai jaise poora aasmaan tumhari khushi mein muskura raha hai,<br>Kyunki tumhari saadgi ke aage aaj har ek sitara bhi pheeka pad gaya hai.<br>Dua bas yahi hai ki tumhari yeh pyari si muskurahat kabhi kam na ho,<br>Happy 21st Birthday—tum meri zindagi ka sabse khoobsurat ehsaas ho.</div>
+    <br><a href="#p0" class="next-btn">Read Again From Start ↺</a>
+  </div>
+
+  <div class="page" id="p0">
+    <div style="font-size:3rem; margin-bottom:10px;">🎂✨💖</div>
+    <h1 class="cover-title">Happy Birthdayyy<br>Sweetheart!</h1>
+    <p class="cover-para">
+      Happy 21st birthday to the girl who effortlessly turns ordinary days into my favorite memories. Today is all about celebrating your kindness, your laughter, and that soft, genuine smile that always manages to make me fall a little harder every single time I see it.
+    </p>
+    <p class="cover-para">
+      Because you deserve something as special and unforgettable as you are, I wrote <strong>21 little poems</strong> just for you—one for every year of your wonderful life. Take a deep breath, get ready to blush a little, and tap your way through every single one.
+    </p>
+    <a href="#p1" class="btn" onclick="startSong()">Start Reading ✨</a>
+  </div>
+
+</div>
+
+<script>
+var filesToTry = ["song.mp3", "song.mp3.mp3", "song.m4a", "song.mp3.m4a", "song.mp4", "song.webm"];
+var audioEl = new Audio();
+audioEl.loop = true;
+audioEl.volume = 0.85;
+var isPlaying = false;
+
+function tryPlay(index) {
+  if (index >= filesToTry.length) {
+    return;
+  }
+  audioEl.src = filesToTry[index];
+  audioEl.play().then(function() {
+    isPlaying = true;
+    removeUnlockers();
+  }).catch(function() {
+    tryPlay(index + 1);
+  });
+}
+
+function startSong() {
+  if (!isPlaying) {
+    tryPlay(0);
+  }
+}
+
+function removeUnlockers() {
+  document.removeEventListener("click", startSong);
+  document.removeEventListener("touchstart", startSong);
+  document.removeEventListener("keydown", startSong);
+  document.removeEventListener("mousemove", startSong);
+}
+
+window.addEventListener("load", startSong);
+document.addEventListener("click", startSong);
+document.addEventListener("touchstart", startSong);
+document.addEventListener("keydown", startSong);
+document.addEventListener("mousemove", startSong);
+</script>
+</body>
+</html>
